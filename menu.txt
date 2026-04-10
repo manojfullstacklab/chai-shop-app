@@ -1,3 +1,5 @@
 Cutting Chai - Rs. 10
 Masala Chai - Rs. 15
 Filter Coffee - Rs. 20
+Cold Coffee - Rs. 30
+Sandwich - Rs. 40
