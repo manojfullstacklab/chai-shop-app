@@ -3,3 +3,4 @@ Masala Chai - Rs. 15
 Filter Coffee - Rs. 20
 Cold Coffee - Rs. 30
 Sandwich - Rs. 40
+Lemon Juice - Rs. 25
